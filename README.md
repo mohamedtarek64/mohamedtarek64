@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👨‍💻 Mohamed Elkenany
+#  Mohamed Elkenany
 
 <br/>
 
@@ -11,20 +11,20 @@
 
 ---
 
-### 👀 About Me
+### About Me
 
 I build systems that solve real business problems. It's not just about writing code — I focus on delivering complete solutions, from efficient database design to a polished user interface.
 
 My core strength is taking complex requirements and turning them into clean, maintainable, and production-ready applications.
 
-#### 🚀 Recent Highlights
+#### Recent Highlights
 **Cloud Kitchen POS** • **E-Learning Platform** • **Courier Management**
 
 I care deeply about the details that make an app professional: dark mode, responsive design, and rigorous testing. While **Laravel and Vue.js** are my primary tools, I adapt my stack to whatever the project's success requires.
 
 ---
 
-### 🌐 Connect with Me
+###  Connect with Me
 
 <p align="center">
 <a href="https://www.linkedin.com/in/mohamed-elkenany-41aab6264"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -35,7 +35,7 @@ I care deeply about the details that make an app professional: dark mode, respon
 
 ---
 
-### 🛠️ Technical Arsenal
+### Technical Arsenal
 
 <img src="https://skillicons.dev/icons?i=php,laravel,python,cpp,java,js,vue,tailwind,mysql,redis,docker,git,vite,postman,vscode" />
 
